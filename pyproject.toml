@@ -1,0 +1,30 @@
+[build-system]
+#Tools
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+#Metadata
+name = "SkyInterpret"
+version = "0.1.0"
+description = "Uses SHAP to interpret a CNN classification output"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+#List the people responsible for the project
+authors = [
+    {name = "Indira Ocampo", email = "indira.ocampo@csic.es"}, 
+    {name = "Guadalupe Canas-Herrera", email = "canasherrera@strw.leidenuniv.nl"}
+]
+
+#Dependencies that pip will install automatically
+dependencies = [
+    "requests",
+    "numpy>=1.20", "shap", "tensorflow>=2.10", "healpy"
+]
+
+#URLs to display on PyPI
+[project.urls]
+"Homepage" = "https://github.com/skyexplain/SkyInterpret"
+"Bug Tracker" = "https://github.com/SkyExplain/SkyInterpret/issues"
