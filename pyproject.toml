@@ -12,6 +12,9 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 
+[tool.setuptools]
+packages = ["my_package"]
+
 #List the people responsible for the project
 authors = [
     {name = "Indira Ocampo", email = "indira.ocampo@csic.es"}, 
