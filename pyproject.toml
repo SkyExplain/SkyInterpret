@@ -7,7 +7,7 @@ build-backend = "setuptools.build_meta"
 #Metadata
 name = "SkyInterpret"
 version = "0.1.0"
-description = "Uses SHAP to interpret a CNN classification output"
+description = "Uses interpretability methods to get intuition about a CNN classification output"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
@@ -24,7 +24,7 @@ authors = [
 #Dependencies that pip will install automatically
 dependencies = [
     "requests",
-    "numpy>=1.20", "shap", "tensorflow>=2.10", "healpy"
+    "numpy>=1.20", "shap", "tensorflow>=2.10"
 ]
 
 #URLs to display on PyPI
