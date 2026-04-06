@@ -1,0 +1,11 @@
+numpy
+scipy
+matplotlib
+camb
+mathsys
+healpy
+astropy
+keras
+pandas
+scikit-learn
+shap
