@@ -15,8 +15,7 @@
 
 The core analysis relies on **SHAP (SHapley Additive exPlanations)** applied directly to the classified CMB images, with a key transformation step that reprojects SHAP attribution maps back onto the sphere as **HEALPix maps** — preserving the geometric structure of the CMB sky.
 
-This code was developed as part of the analysis pipeline for [*Explaining Neural Networks on the Sky: Machine Learning Interpretability for CMB Maps*](https://arxiv.org/abs/XXXX.XXXXX).
-
+This code was developed as part of the analysis pipeline for [*Explaining Neural Networks on the Sky: Machine Learning Interpretability for CMB Maps*](https://arxiv.org/abs/2604.05290).
 ---
 
 ## ✨ Features
